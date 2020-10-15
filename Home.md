@@ -38,7 +38,7 @@ npm run serve
 - routes.js's props take effect.
 - UI-frame's logic is optimized.
 - fixed some terrible Elementui user experience.
-- fixed other tiny bugs.
+- fixed other tiny bugs. <br>
 2020-09-29 Project is initialized.
 
 #### Author & Contact
@@ -78,7 +78,7 @@ npm run serve
 - routes.js 传入初始化属性 正常生效。
 - 界面 frame 逻辑优化完毕。
 - 修复Elementui 抽屉窗口造成窗口抖动的细节体验。
-- 优化其他细微BUG。
+- 优化其他细微BUG。 <br>
 2020-09-29 工程初始化建立。
 
 #### 联系作者
