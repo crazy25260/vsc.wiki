@@ -38,7 +38,8 @@ npm run serve
 - routes.js's props take effect.
 - UI-frame's logic is optimized.
 - fixed some terrible Elementui user experience.
-- fixed other tiny bugs. <br>
+- fixed other tiny bugs.    <br/>
+
 2020-09-29 Project is initialized.
 
 #### Author & Contact
@@ -54,7 +55,7 @@ npm run serve
 VSC 是一个基于VUE.js开发的前端站群系统 <br>
 
 - 支持多种模板和布局。响应式自适应移动和PC界面。<br/>
-- 当前版本默认为【在线影视站的】模板布局：[示例站点](http://v.meyho.cn/) <br>
+- 当前版本默认为【在线影视站的】模板布局：[示例站点](http://v.meyho.cn/) <br/>
 - 风格主要偏手机版，PC版不作为重点考虑。<br/>
 - 后续会加入更多模板和功能模块作为扩展。
 - 可与任意语言开发的后台接口系统对接，快速组装前后端分离站群系统。
@@ -78,7 +79,8 @@ npm run serve
 - routes.js 传入初始化属性 正常生效。
 - 界面 frame 逻辑优化完毕。
 - 修复Elementui 抽屉窗口造成窗口抖动的细节体验。
-- 优化其他细微BUG。 <br>
+- 优化其他细微BUG。 <br/>
+
 2020-09-29 工程初始化建立。
 
 #### 联系作者
